@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box-container{
+    display: grid;
+    background-color: rgb(152, 26, 26);
+    place-items: center;
+    grid-template-rows: 1fr auto 1fr; /* 3 equal rows */
+  height: 100vh; /* take full screen height */
+}
+
+.stopwatch {
+    grid-row: 2;             /* put stopwatch in the middle row */
+    justify-self: center;    /* center horizontally */
+    align-self: center;      /* center vertically inside that row */
+    text-align: center;
+  }
+
+.zeros{
+    justify-content: center;
+    align-items: center;
+}
+
+p{
+    color: white;
+  font-weight: bold;
+  font-size: 50pt;
+}
+
+button{
+    border-radius: 40%;
+    font-size: 20pt;
+    padding: 15px 25px;
+    transition: all 0.12s ease;  /* smooth hover animation */
+
+}
+/* 🔹 Hover effect */
+button:hover {
+    background-color: #edd663;  /* darker blue on hover */
+    transform: scale(1.17);     /* slightly bigger */
+
+  }
